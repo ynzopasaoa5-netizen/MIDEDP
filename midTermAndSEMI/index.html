@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>jQuery Effects & Animations</title>
+
+  <style>
+    body { font-family: Arial, sans-serif; margin:20px; background:#0e1525; color:#f2f2f2; }
+    h1 { text-align:center; margin-bottom:20px; }
+    .section { background:#1b2236; padding:16px; border-radius:10px; margin-bottom:16px; }
+    button { padding:8px 12px; margin:6px; border-radius:8px; border:none; background:#060708; color:#fff; cursor:pointer; }
+    button:hover{ background:#21f400; }
+    .panel { margin-top:10px; padding:12px; background:#121722; border-radius:8px; display:none; }
+    .demo-box { width:320px; height:140px; background:#121722; border-radius:8px; position:relative; margin-top:10px; border:1px solid #222; }
+    .dot { width:40px; height:40px; border-radius:999px; background:#3571ad; position:absolute; left:10px; top:10px; }
+  </style>
+</head>
+<body>
+
+  <h1>jQuery Effects & Animations</h1>
+
+  <div class="section">
+    <h2>Show / Hide / Toggle</h2>
+    <button id="btnShow">Show</button>
+    <button id="btnHide">Hide</button>
+    <button id="btnToggle">Toggle</button>
+    <div id="panel1" class="panel">hahaaha.</div>
+  </div>
+
+  <div class="section">
+    <h2>Fading Effects</h2>
+    <button id="btnFadeIn">fadeIn</button>
+    <button id="btnFadeOut">fadeOut</button>
+    <button id="btnFadeToggle">fadeToggle</button>
+    <button id="btnFadeTo">fadeTo(0.2)</button>
+    <div id="panel2" class="panel">ffffffff</div>
+  </div>
+
+  <div class="section">
+    <h2>Sliding Effects</h2>
+    <button id="btnSlideDown">slideDown</button>
+    <button id="btnSlideUp">slideUp</button>
+    <button id="btnSlideToggle">slideToggle</button>
+    <div id="panel3" class="panel">WWWWWW</div>
+  </div>
+
+  <div class="section">
+    <h2>animate</h2>
+    <button id="btnMove">Move</button>
+    <button id="btnGrow">Grow</button>
+    <button id="btnReset">Reset</button>
+
+    <div class="demo-box">
+      <div id="dot" class="dot"></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Chaining + delay + stop</h2>
+    <button id="btnChain">Chain Animation</button>
+    <button id="btnStop">Stop</button>
+
+    <div class="demo-box">
+      <div id="chainDot" class="dot" style="background:#cc1100"></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Easing Functions</h2>
+    <button id="btnLinear">linear</button>
+    <button id="btnSwing">swing</button>
+    <button id="btnEaseIn">easeInQuad</button>
+    <button id="btnEaseOut">easeOutQuad</button>
+    <button id="btnEaseInOut">easeInOutQuad</button>
+    <button id="btnEaseReset">Reset</button>
+
+    <div class="demo-box" style="height:120px">
+      <div id="easeDot" class="dot" style="background:#ff4df3"></div>
+    </div>
+  </div>
+
+  
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
